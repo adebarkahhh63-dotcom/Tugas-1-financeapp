@@ -93,49 +93,56 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
     // ===== Tambah 2 ATM lagi (total 6) =====
     final atmCards = const [
-      AtmCard(
-        bankName: 'Bank BRI',
-        cardNumber: '**** 2345',
-        balance: 'Rp15.500.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AD6),
-      ),
-      AtmCard(
-        bankName: 'Bank BNI',
-        cardNumber: '**** 8765',
-        balance: 'Rp10.350.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AD6),
-      ),
-      AtmCard(
-        bankName: 'DANA',
-        cardNumber: '**** 1122',
-        balance: 'Rp6.750.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AD6),
-      ),
-      AtmCard(
-        bankName: 'OVO',
-        cardNumber: '**** 3344',
-        balance: 'Rp3.200.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AEF),
-      ),
-      AtmCard(
-        bankName: 'Bank Mandiri',
-        cardNumber: '**** 9988',
-        balance: 'Rp8.850.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AEF),
-      ),
-      AtmCard(
-        bankName: 'Gopay',
-        cardNumber: '**** 5566',
-        balance: 'Rp2.500.000',
-        color1: Color(0xFF6E22EF),
-        color2: Color(0xFF100AEF),
-      ),
-    ];
+  AtmCard(
+    bankName: 'Bank BRI',
+    cardNumber: '**** 2345',
+    balance: 'Rp15.500.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AD6),
+    cardHolderName: 'Ade Barkah',
+  ),
+  AtmCard(
+    bankName: 'Bank BNI',
+    cardNumber: '**** 8765',
+    balance: 'Rp10.350.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AD6),
+    cardHolderName: 'Ade Barkah',
+  ),
+  AtmCard(
+    bankName: 'DANA',
+    cardNumber: '**** 1122',
+    balance: 'Rp6.750.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AD6),
+    cardHolderName: 'Ade Barkah',
+  ),
+  AtmCard(
+    bankName: 'OVO',
+    cardNumber: '**** 3344',
+    balance: 'Rp3.200.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AEF),
+    cardHolderName: 'Ade Barkah',
+  ),
+  AtmCard(
+    bankName: 'Bank Mandiri',
+    cardNumber: '**** 9988',
+    balance: 'Rp8.850.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AEF),
+    cardHolderName: 'Ade Barkah',
+  ),
+  AtmCard(
+    bankName: 'Gopay',
+    cardNumber: '**** 5566',
+    balance: 'Rp2.500.000',
+    color1: Color(0xFF6E22EF),
+    color2: Color(0xFF100AEF),
+    cardHolderName: 'Ade Barkah',
+  ),
+];
+
 
     return Scaffold(
       appBar: AppBar(
